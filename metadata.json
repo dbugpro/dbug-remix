@@ -1,0 +1,7 @@
+{
+  "name": "dbug-remix",
+  "description": "Next-generation administrative control interface with integrated voice assistant and session management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
